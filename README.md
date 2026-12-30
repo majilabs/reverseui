@@ -165,4 +165,4 @@ The full collection has 74 components, with new ones added regularly. It's a one
 
 ## Found a bug?
 
-[Open an issue](https://github.com/majilabs-org/reverseui/issues) with the component's name and the version you used. This repo is generated from our main one, so we apply fixes there and they show up here with the next update.
+[Open an issue](https://github.com/majilabs/reverseui/issues) with the component's name and the version you used. This repo is generated from our main one, so we apply fixes there and they show up here with the next update.

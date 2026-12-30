@@ -9,7 +9,7 @@
   "homepage": "https://reverseui.com",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/majilabs-org/reverseui.git",
+    "url": "git+https://github.com/majilabs/reverseui.git",
     "directory": "packages/react-tailwind"
   },
   "scripts": {
