@@ -201,9 +201,9 @@ const LikeIcon = ({ active }: { active?: boolean }) => (
     width="18"
     height="18"
     stroke={active ? 'hsl(0 0% 99%)' : '#8c8c8c'}
-    stroke-linecap="round"
-    stroke-linejoin="round"
-    stroke-width="2.5"
+    strokeLinecap="round"
+    strokeLinejoin="round"
+    strokeWidth="2.5"
     viewBox="0 0 25 25"
     fill={active ? 'hsl(0 0% 99%)' : 'rgb(35, 35, 35)'}
     style={{
@@ -412,9 +412,9 @@ const StarIcon = () => (
     height="14"
     viewBox="0 0 24 24"
     fill="hsl(0 0% 50%)"
-    stroke-width="2"
-    stroke-linecap="round"
-    stroke-linejoin="round"
+    strokeWidth="2"
+    strokeLinecap="round"
+    strokeLinejoin="round"
   >
     <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
   </svg>

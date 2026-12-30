@@ -6,7 +6,7 @@
 
 <p>Free animated React components you copy, paste and make your own.</p>
 
-<p><a href="https://reverseui.com">Website</a> · <a href="https://reverseui.com/#components-section">All components</a> · <a href="https://reverseui.com/mcp">MCP server</a> · <a href="https://reverseui.com/pricing">Pricing</a></p>
+<p><a href="https://reverseui.com">Website</a> · <a href="https://reverseui.com/#components-section">All components</a> · <a href="https://reverseui.com/mui">For MUI</a> · <a href="https://reverseui.com/mcp">MCP server</a> · <a href="https://reverseui.com/pricing">Pricing</a></p>
 
 </div>
 
