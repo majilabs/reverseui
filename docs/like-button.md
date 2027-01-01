@@ -32,6 +32,6 @@ import LikeButton from '@/components/LikeButton';
 
 | Prop | Type | Default | Description |
 | --- | --- | --- | --- |
-| `count` | `number` |  | The current number of likes displayed in the button. |
-| `isLiked` | `boolean` |  | Indicates if the current user has liked the item. Used to set the initial visual state. |
-| `onClick` | `function` |  | Optional callback triggered when the button is clicked. |
+| `count` | `number` | `0` | How many likes there are without your own. Once it's liked, the button shows one more. |
+| `isLiked` | `boolean` | `false` | Indicates if the current user has liked the item. Used to set the initial visual state. |
+| `onClick` | `() => void` |  | Optional callback triggered when the button is clicked. |

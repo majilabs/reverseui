@@ -32,5 +32,5 @@ import StarRating from '@/components/StarRating';
 
 | Prop | Type | Default | Description |
 | --- | --- | --- | --- |
-| `rating` | `number` | `0` | The number of stars to be filled (0 to 5). |
+| `rating` | `number` | `0` | How many stars are filled, from 0 to 5. Decimals round up. |
 | `size` | `number` | `16` | The size (in pixels) of each star. |

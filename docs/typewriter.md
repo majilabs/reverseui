@@ -41,6 +41,6 @@ import Typewriter from '@/components/Typewriter';
 | `text` | `string` |  | The full text string to animate character by character. |
 | `speed` | `number` | `30` | Typing speed in milliseconds per character. |
 | `delay` | `number` | `0` | Initial delay before typing starts (in milliseconds). |
-| `ease` | `string` | `easeInOut` | Motion easing function to use for the animation. |
+| `ease` | `Easing` | `easeInOut` | Motion easing function to use for the animation. |
 | `showCursor` | `boolean` | `false` | Whether to show a blinking cursor at the end of the text. |
-| `onComplete` | `function` |  | Callback function that fires once the typing animation completes. |
+| `onComplete` | `() => void` |  | Callback function that fires once the typing animation completes. |

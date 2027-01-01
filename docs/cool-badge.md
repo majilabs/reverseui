@@ -20,5 +20,5 @@ npm install @emotion/react @emotion/styled @mui/system
 
 | Prop | Type | Default | Description |
 | --- | --- | --- | --- |
-| `color` | `enum` | `green` | Sets the badge theme color and gradient style. |
+| `color` | `'blue' \| 'green'` | `green` | Sets the badge theme color and gradient style. |
 | `label` | `string` |  | Text content displayed inside the badge. |

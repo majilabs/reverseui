@@ -49,7 +49,7 @@ import RippleTransition from '@/components/RippleTransition';
 
 | Prop | Type | Default | Description |
 | --- | --- | --- | --- |
-| `images` | `string[]` | `['https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&q=80', 'https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=1200&q=80', 'https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=1200&q=80']` | Image URLs the ripple cycles through. Each click reveals the next one and loops back to the first at the end. |
+| `images` | `string[]` | `[]` | Image URLs the ripple cycles through. Each click reveals the next one and loops back to the first at the end. |
 | `waveSpeed` | `number` | `1.6` | Radial speed of the wavefront in normalised units. |
 | `sigma` | `number` | `0.15` | Gaussian envelope half-width around the wavefront. |
 | `waveFreq` | `number` | `5` | Spatial frequency of the ripple cosine packed inside the envelope. |

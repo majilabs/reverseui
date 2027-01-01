@@ -29,3 +29,20 @@ import DitheredLogo from '@/components/DitheredLogo';
   diffusionStrength={1.0}
 />
 ```
+
+## Props
+
+| Prop | Type | Default | Description |
+| --- | --- | --- | --- |
+| `imageSrc` | `string` |  | URL of the logo. A PNG or SVG with a transparent background works best. An image from another domain has to allow cross-origin use. |
+| `gridSize` | `number` | `200` | Dots along the longer side of the logo. More dots show more detail. |
+| `scale` | `number` | `0.5` | Size of the logo, as a share of the shorter side of the canvas. |
+| `dotScale` | `number` | `1` | Size of each dot. Below 1 leaves gaps between them. |
+| `invert` | `boolean` | `true` | Draws the dark parts of the logo as black dots. Turn it off to draw the light parts in gray. |
+| `cornerRadius` | `number` | `0.2` | Rounds the corners of the image, as a share of its shorter side. Only used with `invert`. |
+| `threshold` | `number` | `180` | Brightness a pixel has to pass to count as light, from 0 to 255. |
+| `contrast` | `number` | `0` | Contrast added before dithering, from -255 to 255. |
+| `gamma` | `number` | `1` | Brightens the midtones above 1 and darkens them below 1. |
+| `blur` | `number` | `3.75` | Blur applied to the image first, in pixels. It softens flat shapes into gradients. |
+| `diffusionStrength` | `number` | `1` | How much of the rounding error passes on to nearby dots. Lower values look flatter. |
+| `serpentine` | `boolean` | `true` | Scans every other row backwards, which avoids diagonal streaks. |

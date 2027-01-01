@@ -23,3 +23,9 @@ import ShinyButton from '@/components/ShinyButton';
 
 <ShinyButton> Learn more about Reverse UI </ShinyButton>
 ```
+
+## Props
+
+| Prop | Type | Default | Description |
+| --- | --- | --- | --- |
+| `children` | `ReactNode` |  | What goes inside the button, such as text or an icon. |
